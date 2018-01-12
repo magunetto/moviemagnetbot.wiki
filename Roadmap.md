@@ -4,6 +4,6 @@
 - [ ] Search magnet links of movies / tvs by name
 - [x] Download movies in search results automatically
 - [ ] Search magnet links of animes or something else (more torrent sites supported)
+- [ ] Watch for Douban wishlist, auto-download new items
 - [ ] Web UI for more complicated UEs
 - [ ] Search magnet links of all movies / tvs by Douban user links
-- [ ] Watch for Douban wishlist
