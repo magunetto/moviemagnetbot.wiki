@@ -1,5 +1,9 @@
 ## Features
 
-- [x] Search magnet links of movies by IMDb or Douban links
+- [x] Search magnet links of movies / tvs by IMDb or Douban links
+- [ ] Search magnet links of movies / tvs by name
 - [x] Download movies in search results automatically
-- [ ] tbd
+- [ ] Search magnet links of animes or something else (more torrent sites supported)
+- [ ] Web UI for more complicated UEs
+- [ ] Search magnet links of all movies / tvs by Douban user links
+- [ ] Watch for Douban wishlist
