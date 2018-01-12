@@ -2,7 +2,7 @@
 
 - [x] Search magnet links of movies / tvs by IMDb or Douban links
 - [ ] Search magnet links of movies / tvs by name
-- [ ] Inline mode for search in other chats
+- [ ] Inline mode for searching in other chats
 - [x] Download movies in search results automatically
 - [ ] Search magnet links of animes or something else (more torrent sites supported)
 - [ ] Watch for Douban wishlist, auto-download new items
