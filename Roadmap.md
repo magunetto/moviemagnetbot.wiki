@@ -4,6 +4,7 @@
 - [ ] Search magnet links of movies / tvs by name
 - [ ] Inline mode for searching in other chats
 - [x] Download movies in search results automatically
+- [ ] Replies indicates the subscribing status for RSS feeds
 - [ ] Search magnet links of animes or something else (more torrent sites supported)
 - [ ] Watch for Douban wishlist, auto-download new items
 - [ ] Web UI for more complicated UEs
