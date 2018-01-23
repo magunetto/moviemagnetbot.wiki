@@ -9,5 +9,6 @@
 - [ ] User wishlist for movies which have no torrents when querying
 - [ ] Notifications when new torrents available for movies in wishlists
 - [ ] Watch for Douban wishlist, auto-download new items
-- [ ] Web UI for more complicated UEs
 - [ ] Search magnet links of all movies / tvs by Douban user links
+- [ ] WeChat app
+- [ ] Web UI for more complicated UE
