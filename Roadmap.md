@@ -6,6 +6,8 @@
 - [x] Download movies in search results automatically
 - [x] Replies about tasks indicates the subscribing status of RSS feeds
 - [ ] Search magnet links of animes or something else (more torrent sites supported)
+- [ ] User wishlist for movies which have no torrents when querying
+- [ ] Notifications when new torrents available for movies in wishlists
 - [ ] Watch for Douban wishlist, auto-download new items
 - [ ] Web UI for more complicated UEs
 - [ ] Search magnet links of all movies / tvs by Douban user links
