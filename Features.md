@@ -1,3 +1,7 @@
+This is sort of a roadmap of this project, though there’re features directly committed before adding to this page.
+
+All users of this project are encouraged to add their own thoughts here. Please feel free to discuss in our [user group](https://t.me/moviemagnetusers).
+
 - UI / UX
   - [x] Telegram bot in private chats
   - [x] Telegram bot in groups or supergroups
