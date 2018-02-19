@@ -1,5 +1,3 @@
-## Features
-
 - UI / UX
   - [x] Telegram bot in private chats
   - [x] Telegram bot in groups or supergroups
