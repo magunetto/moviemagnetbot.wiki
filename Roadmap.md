@@ -1,13 +1,26 @@
 ## Features
 
-- [x] Search magnet links of movies / tvs by IMDb or Douban links
-- [x] Search magnet links of movies / tvs by name
-- [ ] Inline mode for searching in other chats
-- [x] Download movies in search results automatically
-- [x] Replies about tasks indicates the subscribing status of RSS feeds
-- [ ] Search magnet links of animes or something else (more torrent sites supported)
-- [ ] User wishlist for movies which have no torrents when querying
-- [ ] Notifications when new torrents available for movies in wishlists
-- [ ] Watch for Douban wishlist, auto-download new items
-- [ ] Search magnet links of all movies / tvs by Douban user links
-- [ ] Web UI for more complicated UE
+- UI / UX
+  - [x] Telegram bot in private chats
+  - [x] Telegram bot in groups or supergroups
+  - [ ] Telegram inline query (TBD)
+  - [ ] Web UI (TBD)
+  - [ ] other bot platforms or clients (TBD)
+
+- Search information of movies and TVs
+  - [x] By title
+  - [ ] By other metadata
+
+- Search magnet links of movies and TVs
+  - [x] By IMDb links
+  - [x] By Douban movie links
+  - [ ] By Douban user links
+  - [x] From RARBG
+  - [ ] From other torrent sites
+  - [ ] Remember movies in wishlist which have no torrents for user
+  - [ ] Notify user when new torrents available for movies in wishlist
+
+- Download
+  - [x] Append requested magnet links to RSS feed for auto-download
+  - [x] Replies to tasks indicates the subscribing status of RSS feeds (last check in one day or not)
+  - [ ] Monitoring Douban wishlist, auto-download new items (in preferred format /size)
