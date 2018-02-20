@@ -2,16 +2,20 @@ This is sort of a roadmap of this project, though there’re features directly c
 
 All users of this project are encouraged to add their own thoughts here. Please feel free to discuss in our [user group](https://t.me/moviemagnetusers).
 
-- UI / UX
+- Telegram bot
   - [x] Telegram bot in private chats
   - [x] Telegram bot in groups or supergroups
   - [ ] Telegram inline query (TBD)
+
+- Other clients
   - [ ] Web UI (TBD)
-  - [ ] other bot platforms or clients (TBD)
+  - [ ] other bot platforms (TBD)
+  - [ ] other clients (TBD)
 
 - Search information of movies and TVs
   - [x] By title
-  - [ ] By other metadata
+  - [x] By crew member name
+  - [ ] By other metadata (TBD)
 
 - Search magnet links of movies and TVs
   - [x] By IMDb links
