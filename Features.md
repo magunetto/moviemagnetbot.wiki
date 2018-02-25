@@ -7,11 +7,6 @@ All users of this project are encouraged to add their own thoughts here. Please 
   - [x] Telegram bot in groups or supergroups
   - [ ] Telegram inline query (TBD)
 
-- Other clients
-  - [ ] Web UI (TBD)
-  - [ ] other bot platforms (TBD)
-  - [ ] other clients (TBD)
-
 - Search information of movies and TVs
   - [x] By title
   - [x] By crew member name
@@ -30,3 +25,8 @@ All users of this project are encouraged to add their own thoughts here. Please 
   - [x] Append requested magnet links to RSS feed for auto-download
   - [x] Replies to tasks indicates the subscribing status of RSS feeds (last check in one day or not)
   - [ ] Monitoring Douban wishlist, auto-download new items (in preferred format /size)
+
+- Other clients
+  - [ ] Web UI (TBD)
+  - [ ] other bot platforms (TBD)
+  - [ ] other clients (TBD)
