@@ -24,7 +24,7 @@ All users of this project are encouraged to add their own thoughts here. Please 
 - Download
   - [x] Append requested magnet links to RSS feed for auto-download
   - [x] Replies to tasks indicates the subscribing status of RSS feeds (last check in one day or not)
-  - [ ] Monitoring Douban wishlist, auto-download new items (in preferred format /size)
+  - [ ] Monitoring Douban wishlist, auto-download new items (in preferred format or size)
 
 - Other clients
   - [ ] Web UI (TBD)
