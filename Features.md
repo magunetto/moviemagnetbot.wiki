@@ -9,6 +9,10 @@ All users of this project are encouraged to add their own thoughts here. Please 
   - [ ] Deep linking
   - [ ] Sharing deep links
 
+- Telegram channel
+  - [x] News
+  - [ ] Daily recommendation (TBD)
+
 - Search information of movies and TVs
   - [x] By title
   - [x] By crew member name
