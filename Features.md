@@ -3,9 +3,11 @@ This is sort of a roadmap of this project, though there’re features directly c
 All users of this project are encouraged to add their own thoughts here. Please feel free to discuss in our [user group](https://t.me/moviemagnetusers).
 
 - Telegram bot
-  - [x] Telegram bot in private chats
-  - [x] Telegram bot in groups or supergroups
-  - [ ] Telegram inline query (TBD)
+  - [x] In private chats
+  - [x] In groups or supergroups
+  - [ ] Inline query (TBD)
+  - [ ] Deep linking
+  - [ ] Sharing deep links
 
 - Search information of movies and TVs
   - [x] By title
@@ -13,7 +15,8 @@ All users of this project are encouraged to add their own thoughts here. Please 
   - [ ] By other metadata (TBD)
 
 - Search magnet links of movies and TVs
-  - [x] By IMDb links
+  - [x] By IMDb id
+  - [x] By TMDb id
   - [x] By Douban movie links
   - [ ] By Douban user links
   - [x] From RARBG
