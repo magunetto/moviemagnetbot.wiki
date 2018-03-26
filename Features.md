@@ -17,6 +17,7 @@ All users of this project are encouraged to add their own thoughts here. Please 
   - [x] By title
   - [x] By crew member name
   - [ ] By other metadata (TBD)
+  - [ ] Display complete result in multiple pages
 
 - Search magnet links of movies and TVs
   - [x] By IMDb id
@@ -24,6 +25,8 @@ All users of this project are encouraged to add their own thoughts here. Please 
   - [x] By Douban movie links
   - [ ] By Douban user links
   - [x] From RARBG
+  - [ ] From Nyaa (TBD)
+  - [ ] Display complete result in multiple pages
   - [ ] From other torrent sites
   - [ ] Remember movies in wishlist which have no torrents for user
   - [ ] Notify user when new torrents available for movies in wishlist
