@@ -23,14 +23,13 @@ All users of this project are encouraged to add their own thoughts here. Please 
   - [x] By IMDb id
   - [x] By TMDb id
   - [x] By Douban movie links
-  - [ ] By Douban user links
   - [x] From RARBG
   - [ ] From Nyaa (TBD)
-  - [ ] Display complete result in multiple pages
   - [ ] From other torrent sites
+  - [ ] By connecting Douban account
+  - [ ] Display complete result in multiple pages
   - [ ] Remember movies in wishlist which have no torrents for user
   - [ ] Notify user when new torrents available for movies in wishlist
-  - [ ] Notify user when new torrents available for movies in Douban wishlist
 
 - Download
   - [x] Append requested magnet links to RSS feed for auto-download
