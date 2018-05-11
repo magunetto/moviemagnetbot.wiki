@@ -30,11 +30,13 @@ All users of this project are encouraged to add their own thoughts here. Please 
   - [ ] From other torrent sites
   - [ ] Remember movies in wishlist which have no torrents for user
   - [ ] Notify user when new torrents available for movies in wishlist
+  - [ ] Notify user when new torrents available for movies in Douban wishlist
 
 - Download
   - [x] Append requested magnet links to RSS feed for auto-download
   - [x] Replies to tasks indicates the subscribing status of RSS feeds (last check in one day or not)
-  - [ ] Monitoring Douban wishlist, auto-download new items (in preferred format or size)
+  - [x] View download history
+  - [x] Clear download history
 
 - Other clients
   - [ ] Web UI (TBD)
