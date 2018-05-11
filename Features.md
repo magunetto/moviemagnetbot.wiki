@@ -25,11 +25,11 @@ All users of this project are encouraged to add their own thoughts here. Please 
   - [x] By Douban movie links
   - [x] From RARBG
   - [ ] From Nyaa (TBD)
-  - [ ] From other torrent sites
+  - [ ] From other file sharing sites
   - [ ] By connecting Douban account
   - [ ] Display complete result in multiple pages
-  - [ ] Remember movies in wishlist which have no torrents for user
-  - [ ] Notify user when new torrents available for movies in wishlist
+  - [ ] Remember movies in wishlist which have no magnet links for user
+  - [ ] Notify user when new magnet links available for movies in wishlist
 
 - Download
   - [x] Append requested magnet links to RSS feed for auto-download
