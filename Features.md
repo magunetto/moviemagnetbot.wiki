@@ -32,6 +32,7 @@ All users of this project are encouraged to add their own thoughts here. Please 
   - [ ] Notify user when new magnet links available for movies in wishlist
 
 - Download
+  - [x] Any links from user input
   - [x] Append requested magnet links to RSS feed for auto-download
   - [x] Replies to tasks indicates the subscribing status of RSS feeds (last check in one day or not)
   - [x] View download history
