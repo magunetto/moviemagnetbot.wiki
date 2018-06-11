@@ -4,7 +4,7 @@ All users of this project are encouraged to add their own thoughts here. Please 
 
 - Telegram bot
   - [x] In private chats
-  - [x] In groups or supergroups
+  - [x] ~In groups or supergroups~
   - [ ] Inline query (TBD)
   - [ ] Deep linking
   - [ ] Sharing deep links
